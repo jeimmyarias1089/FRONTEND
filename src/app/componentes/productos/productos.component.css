@@ -1,0 +1,11 @@
+img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.btn:not(:disabled):not(.disabled) {
+  cursor: pointer;
+  background: #6B9080;
+  border: #6B9080;
+  margin-bottom: 10px;
+}

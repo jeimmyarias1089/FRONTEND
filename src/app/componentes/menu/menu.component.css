@@ -1,0 +1,45 @@
+
+nav.navbar.navbar-expand-lg.navbar-light.bg-light {
+    background: #CCE3DE !important;
+    color: #1D3557 !important;
+}
+
+.navbar-light .navbar-brand {
+  color: #1D3557;
+}
+
+.navbar-light .navbar-nav .active>.nav-link, .navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .nav-link.show, .navbar-light .navbar-nav .show>.nav-link {
+  color: #1D3557;
+}
+
+a {
+  color: #1D3557;
+  text-decoration: none;
+}
+.navbar-light .navbar-nav .nav-link {
+  color: #1D3557;
+}
+
+.btn {
+  display: inline-block;
+  font-weight: 400;
+  color: #1D3557;
+  text-align: center;
+  vertical-align: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background-color: #6B9080;
+  border: 1px solid transparent;
+  padding: .375rem .75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: .25rem;
+  transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+img {
+  vertical-align: middle;
+  border-style: none;
+  width: 130px;
+}

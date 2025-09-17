@@ -1,0 +1,70 @@
+.w-100 {
+  width: 1064px;
+  height: 420px;
+  margin-left: 0%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.marcas{
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  width: 1348px;
+}
+
+.marcas img{
+  border-radius: 50%;
+  width: 150px;
+}
+.marcas img:hover{
+  cursor: pointer;
+  box-shadow: 4px 10px 10px #6B9080;
+}
+
+
+.accesosDirectos{
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  justify-content: center;
+  gap: 40px;
+
+}
+.gafasDeSol a{
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  color:#1D3557;
+  font-weight: bold;
+}
+.accesorios a{
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  color:#1D3557;
+  font-weight: bold;
+}
+.oftalmologicas a{
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  color:#1D3557;
+  font-weight: bold;
+}
+.lentesDeContacto a{
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  color:#1D3557;
+  font-weight: bold;
+}
+
+img {
+  vertical-align: middle;
+  border-style: none;
+  width: 200px;
+}
+

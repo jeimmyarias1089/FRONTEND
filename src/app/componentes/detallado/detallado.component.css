@@ -1,0 +1,15 @@
+@media (min-width: 768px) {
+  .col-md-6 {
+      -ms-flex: 0 0 50%;
+      flex: 0 0 50%;
+      max-width: 50%;
+      margin-top: 20px;
+      margin-bottom: 20px;
+  }
+}
+.btn-primary {
+  font-weight: bolder;
+  color: #FFFFFF;
+  background-color: #6B9080;
+  border-color: #6B9080;
+}

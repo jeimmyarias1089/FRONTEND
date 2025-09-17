@@ -1,0 +1,18 @@
+.mr-3, .mx-3 {
+  width: 289px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+.media {
+  display: -ms-flexbox;
+  display: flex
+;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  width: 930px;
+  margin-top: 20px;
+  margin-left: 135px;
+}

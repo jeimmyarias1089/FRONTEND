@@ -1,0 +1,32 @@
+div#registro{
+  width: 375px;
+  border: solid 1px;
+  margin-left: calc(50% - 187px);
+  padding: 29px;
+  background: #CCE3DE;
+  border-radius: 12px;
+  border-color: #CCE3DE;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.btn-primary {
+  color: #1D3557;
+  background-color: #6B9080;
+  border-color: #6B9080;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #1D3557;
+  text-align: left;
+  background-color: #fff;
+}
+label {
+  display: inline-block;
+  margin-bottom: .5rem;
+  color: #1D3557;
+}

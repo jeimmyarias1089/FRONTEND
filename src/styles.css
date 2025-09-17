@@ -1,0 +1,9 @@
+/* You can add global styles to this file, and also import other style files */
+div#areadetrabajo{
+  float: right;
+  width: calc(100% - 214px);
+  height: calc(100% - 39px);
+  overflow: auto;
+  color: #1D3557 ;
+}
+

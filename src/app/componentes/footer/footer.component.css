@@ -1,0 +1,17 @@
+.nav-link {
+  display: block;
+  /* padding: .5rem 1rem; */
+}
+
+footer{
+  background: #A1C181;
+  color: #1D3557;
+  padding-top: 23px;
+  padding-bottom: 18px;
+  text-decoration: none;
+}
+a {
+  color: #1D3557;
+  text-decoration: none;
+  background-color: transparent;
+}

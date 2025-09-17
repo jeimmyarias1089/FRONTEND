@@ -1,0 +1,56 @@
+div#logoempresa{
+  vertical-align: middle;
+  border-style: none;
+  width: 150px;
+  margin-top: 21px;
+  margin-bottom: 21px;
+  margin-left: 21px;
+}
+
+div#menu{
+  background: #CCE3DE;
+  width: 214px;
+  height: calc(100vh - 39px);
+  float: left;
+  color: #1D3557;
+  font-size: 16px;
+
+
+}
+div#nombre{
+  font-style: italic;
+  font-weight: bold;
+}
+div#rol{
+  font-style: italic;
+}
+
+div#datosusuario img{
+  width: 60px;
+  border-radius: 50%;
+  float: left;
+  margin-left: 4px;
+  margin-right: 15px;
+  margin-left: 21px;
+
+}
+
+.itemmenu{
+  margin-top: 21px;
+  font-size: 18px;
+  margin-left: 21px;
+  margin-bottom: 18px;
+  cursor: pointer;
+}
+img {
+  vertical-align: middle;
+  border-style: none;
+  width: 160px;
+  height: 70px;
+
+}
+div#barrasuperior{
+  width: 100%;
+  background: #CCE3DE;
+  height: 39px;
+}
